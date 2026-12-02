@@ -15,4 +15,4 @@ def get_day(day: int):
         data[day] = req.text
         pickle.dump(data, open("data.pkl", "wb"))
 
-    return data[day]
+    return data[day].rstrip("\n")
