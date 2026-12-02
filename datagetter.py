@@ -11,7 +11,7 @@ def get_day(day: int):
     data = pickle.load(open("data.pkl", "rb"))
 
     if not day in data:
-        req = requests.get("https://adventofcode.com/2026/day/1/input", cookies=cookies)
+        req = requests.get(f"https://adventofcode.com/2026/day/{day}/input", cookies=cookies)
         data[day] = req.text
         pickle.dump(data, open("data.pkl", "wb"))
 
